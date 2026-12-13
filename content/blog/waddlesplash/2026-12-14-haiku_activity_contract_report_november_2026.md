@@ -2,7 +2,7 @@
 type = "blog"
 title = "Haiku Activity & Contract Report, November 2026"
 author = "waddlesplash"
-date = "2026-12-12 18:20:00-05:00"
+date = "2026-12-14 00:00:00-05:00"
 tags = ["contractor", "activity report"]
 +++
 
@@ -210,7 +210,7 @@ DigitalBox98 fixed some problems with ARM64 on the Raspberry Pi 4, getting us in
 
 ### Whew, that was a lot!
 
-Yes, and December's shaping up to be even bigger! At time of writing, I'm at 300 commits exactly over the past 30 days (371 total for all of November and December so far), mostly due to the sheer number of bugs that are being discovered by LLMs. (This might be some kind of personal record, but I haven't checked.)
+Yes, and December's shaping up to be even bigger! At time of writing, I'm at around 300 commits over the past 30 days (371 total for all of November and December so far), mostly due to the sheer number of bugs that are being discovered by LLMs. (This might be some kind of personal record, but I haven't checked.)
 
 At the beginning, we were mostly keeping up with the stream of LLM-discovered bugs, but at this point we're falling behind somewhat. I suppose that was to be expected, seeing as there's a lot of people generating changes with LLMs on the various forks now, and while a lot of the bugs are small and can be knocked out quickly, some are larger and require careful analysis, testing, and more significant changes.
 
