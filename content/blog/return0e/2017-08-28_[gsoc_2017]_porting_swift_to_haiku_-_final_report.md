@@ -29,7 +29,7 @@ Here's a short review below on what has been completed and still outstanding on 
 * Run tests against the newly built standard library and swiftc. 
 	* [Normal test results for Swift 3.1](https://gist.github.com/return/6af6bbf84fa507d9ad6043fb593942b7).
 	* [Detailed test results for Swift 3.1](https://gist.github.com/return/0ff2de707abdfe0bc2da33058071025c)
-* Sent pull request upstream to apple/swift [(PR #11583)]((https://github.com/apple/swift/pull/11583))
+* Sent pull request upstream to apple/swift [(PR #11583)](https://github.com/apple/swift/pull/11583)
 
  
 ## What needs to be done (After GSoC):
